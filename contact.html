@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact our hotel management team. We're here to help with your queries and bookings.">
+    <meta name="keywords" content="contact, hotel support, customer service">
+    <meta name="author" content="Hotel Management">
+    <title>Contact Us - Hotel Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  </head>
+  
+  <body class="main">
+    
+        <nav id="navbar">
+          <div id="logo"></div>
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul>
+            <li class="item"><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li class="item"><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+            <li class="item"><a href="featured.html"><i class="fas fa-star"></i> Featured</a></li>
+            <li class="item"><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            <a href="HotelForm.html" class="btn btn-nav">Login / Register</a>
+            <input type="text" placeholder="Search hotels..." class="search-box" aria-label="Search hotels">
+          </ul>
+        </nav>
+
+        <!-- Contact Section -->
+        <div class="container mt-5 mb-5">
+          <div class="featured-header">
+            <h2>Get in Touch</h2>
+            <p>We'd love to hear from you. Send us a message and we'll respond within 24 hours.</p>
+          </div>
+
+          <div class="row mt-5 contact-row">
+            <!-- Contact Form -->
+            <div class="col-md-6 col-contact">
+              <div class="contact-form">
+                <h4 class="mb-4">Send us a Message</h4>
+                <form id="contactForm">
+                  <div class="mb-3">
+                    <label for="contactName" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="contactName" placeholder="Your Name" required>
+                    <small class="text-danger" id="nameError"></small>
+                  </div>
+                  <div class="mb-3">
+                    <label for="contactEmail" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" id="contactEmail" placeholder="your.email@example.com" required>
+                    <small class="text-danger" id="emailError"></small>
+                  </div>
+                  <div class="mb-3">
+                    <label for="contactPhone" class="form-label">Phone Number</label>
+                    <input type="tel" class="form-control" id="contactPhone" placeholder="+91 XXXXX XXXXX" required>
+                    <small class="text-danger" id="phoneError"></small>
+                  </div>
+                  <div class="mb-3">
+                    <label for="contactSubject" class="form-label">Subject</label>
+                    <input type="text" class="form-control" id="contactSubject" placeholder="What is this about?" required>
+                    <small class="text-danger" id="subjectError"></small>
+                  </div>
+                  <div class="mb-3">
+                    <label for="contactMessage" class="form-label">Message</label>
+                    <textarea class="form-control" id="contactMessage" rows="5" placeholder="Your message here..." required></textarea>
+                    <small class="text-danger" id="messageError"></small>
+                  </div>
+                  <button type="submit" class="btn btn-book w-100">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                  </button>
+                  <div id="contactSuccess" class="alert alert-success mt-3" style="display: none;">
+                    <i class="fas fa-check-circle"></i> Thank you! Your message has been sent successfully.
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-md-6 col-contact">
+              <div class="contact-info">
+                <h4 class="mb-4">Contact Information</h4>
+                
+                <div class="info-card mb-4">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <h6>Address</h6>
+                    <p>123 Hotel Street, Hospitality City<br>Ahmedabad, Gujarat 380001<br>India</p>
+                  </div>
+                </div>
+
+                <div class="info-card mb-4">
+                  <i class="fas fa-phone"></i>
+                  <div>
+                    <h6>Phone</h6>
+                    <p><a href="tel:+919163456789">+91 9163 456 789</a><br>
+                    <a href="tel:+919876543210">+91 9876 543 210</a></p>
+                  </div>
+                </div>
+
+                <div class="info-card mb-4">
+                  <i class="fas fa-envelope"></i>
+                  <div>
+                    <h6>Email</h6>
+                    <p><a href="mailto:support@hotelmanagement.com">support@hotelmanagement.com</a><br>
+                    <a href="mailto:booking@hotelmanagement.com">booking@hotelmanagement.com</a></p>
+                  </div>
+                </div>
+
+                <div class="info-card mb-4">
+                  <i class="fas fa-clock"></i>
+                  <div>
+                    <h6>Business Hours</h6>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+                    Saturday: 10:00 AM - 4:00 PM<br>
+                    Sunday: Closed</p>
+                  </div>
+                </div>
+
+                <div class="social-links mt-4">
+                  <h6 class="mb-3">Follow Us</h6>
+                  <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                  <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                  <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                  <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <footer id="footer">
+          <div class="footer-section">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="featured.html">Featured Hotels</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h5>Support</h5>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Booking Policy</a></li>
+              <li><a href="#">Cancellation Policy</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h5>Company</h5>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Press</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h5>Follow Us</h5>
+            <div class="social-icons">
+              <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+              <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </footer>
+
+        <div class="footer-bottom">
+          <p>&copy; 2024 Hotel Management. All rights reserved.</p>
+        </div>
+        <script src="nav.js"></script>
+    <script src="validation.js"></script>
+    <script>
+      // Contact Form Submission
+      document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const phone = document.getElementById('contactPhone').value.trim();
+        const subject = document.getElementById('contactSubject').value.trim();
+        const message = document.getElementById('contactMessage').value.trim();
+        
+        // Simple validation
+        if (!name || !email || !phone || !subject || !message) {
+          alert('Please fill in all fields');
+          return;
+        }
+        
+        // Save contact message to local storage
+        let contactMessages = JSON.parse(localStorage.getItem('contactMessages')) || [];
+        contactMessages.push({
+          id: Date.now(),
+          name,
+          email,
+          phone,
+          subject,
+          message,
+          date: new Date().toLocaleString()
+        });
+        localStorage.setItem('contactMessages', JSON.stringify(contactMessages));
+        
+        // Show success message
+        document.getElementById('contactSuccess').style.display = 'block';
+        document.getElementById('contactForm').reset();
+        
+        console.log('✅ Contact message saved!');
+        
+        // Hide success message after 3 seconds
+        setTimeout(() => {
+          document.getElementById('contactSuccess').style.display = 'none';
+        }, 3000);
+      });
+    </script>
+  </body>
+</html>

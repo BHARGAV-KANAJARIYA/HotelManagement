@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your perfect hotel stay with our easy-to-use booking form.">
+    <meta name="keywords" content="hotel booking, reservation, accommodation">
+    <title>Hotel Booking - Reserve Your Stay</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, rgba(63, 100, 181, 0.3) 0%, rgba(107, 174, 214, 0.2) 100%), url(cloud1.jpeg);
+            background-attachment: fixed;
+            background-size: cover;
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 600px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.97) 0%, rgba(245, 245, 245, 0.97) 100%);
+            padding: 50px;
+            border-radius: 12px;
+            border: 3px solid #b36254;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .form-header h1 {
+            font-size: 2rem;
+            color: #b36254;
+            font-weight: 700;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #b36254;
+            padding-bottom: 15px;
+        }
+
+        .form-header p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-top: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-row.full {
+            grid-template-columns: 1fr;
+        }
+
+        label {
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        label .required {
+            color: #e74c3c;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="time"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            border: 2px solid #ddd;
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            background-color: rgba(255, 255, 255, 0.9);
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transition: all 0.3s ease;
+            margin-bottom: 0;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="date"]:focus,
+        input[type="time"]:focus,
+        input[type="number"]:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: #b36254;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(179, 98, 84, 0.2);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        select {
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+            padding-right: 35px;
+        }
+
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            background-color: rgba(179, 98, 84, 0.05);
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .radio-option:hover {
+            background-color: rgba(179, 98, 84, 0.1);
+            border-color: #b36254;
+        }
+
+        .radio-option input[type="radio"] {
+            margin-right: 12px;
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: #b36254;
+        }
+
+        .radio-option span {
+            cursor: pointer;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .form-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+        .btn {
+            padding: 14px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .btn-submit {
+            background: linear-gradient(135deg, #b36254 0%, #8b5a3c 100%);
+            color: white;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(179, 98, 84, 0.3);
+        }
+
+        .btn-reset {
+            background-color: #95a5a6;
+            color: white;
+        }
+
+        .btn-reset:hover {
+            background-color: #7f8c8d;
+            transform: translateY(-2px);
+        }
+
+        .error-message {
+            color: #e74c3c;
+            font-size: 0.85rem;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .success-message {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: none;
+            border: 1px solid #c3e6cb;
+        }
+
+        @media (max-width: 600px) {
+            .form-container {
+                padding: 30px;
+            }
+
+            .form-header h1 {
+                font-size: 1.5rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .form-actions {
+                grid-template-columns: 1fr;
+            }
+
+            label {
+                font-size: 0.9rem;
+            }
+
+            input,
+            textarea,
+            select {
+                padding: 10px 12px;
+                font-size: 0.9rem;
+            }
+
+            .btn {
+                padding: 12px 20px;
+                font-size: 0.9rem;
+            }
+        }
+
+        .info-text {
+            background-color: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            color: #1565c0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <div class="form-header">
+            <h1><i class="fas fa-hotel"></i> Hotel Booking</h1>
+            <p>Reserve your perfect stay in just a few minutes</p>
+        </div>
+
+        <div class="success-message" id="successMsg">
+            <i class="fas fa-check-circle"></i> Booking submitted successfully!
+        </div>
+
+        <form id="bookingForm" onsubmit="return validateForm(event)">
+            <!-- Guest Information -->
+            <div class="form-group">
+                <h3 style="color: #b36254; font-size: 1.1rem; margin-bottom: 15px; border-bottom: 2px solid #b36254; padding-bottom: 10px;">
+                    <i class="fas fa-user"></i> Guest Information
+                </h3>
+
+                <div class="form-row">
+                    <div>
+                        <label for="firstName">First Name <span class="required">*</span></label>
+                        <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                        <span class="error-message" id="fnError">First name is required</span>
+                    </div>
+                    <div>
+                        <label for="lastName">Last Name <span class="required">*</span></label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                        <span class="error-message" id="lnError">Last name is required</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    <span class="error-message" id="emailError">Valid email is required</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number <span class="required">*</span></label>
+                    <input type="text" id="phone" name="phone" placeholder="+1 (555) 123-4567" required>
+                    <span class="error-message" id="phoneError">Phone number is required</span>
+                </div>
+            </div>
+
+            <!-- Booking Details -->
+            <div class="form-group">
+                <h3 style="color: #b36254; font-size: 1.1rem; margin-bottom: 15px; border-bottom: 2px solid #b36254; padding-bottom: 10px;">
+                    <i class="fas fa-door-open"></i> Booking Details
+                </h3>
+
+                <div class="form-row">
+                    <div>
+                        <label for="roomType">Room Type <span class="required">*</span></label>
+                        <select id="roomType" name="roomType" required>
+                            <option value="">Please Select a Room Type</option>
+                            <option value="single">Single Room</option>
+                            <option value="double">Double Room</option>
+                            <option value="deluxe">Deluxe Room</option>
+                            <option value="twin">Twin Room</option>
+                            <option value="triple">Triple Room</option>
+                            <option value="suite">Suite</option>
+                        </select>
+                        <span class="error-message" id="roomError">Room type is required</span>
+                    </div>
+                    <div>
+                        <label for="guests">Number of Guests <span class="required">*</span></label>
+                        <input type="number" id="guests" name="guests" placeholder="1" min="1" max="10" required>
+                        <span class="error-message" id="guestError">Number of guests is required</span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div>
+                        <label for="arrivalDate">Arrival Date <span class="required">*</span></label>
+                        <input type="date" id="arrivalDate" name="arrivalDate" required>
+                        <span class="error-message" id="arrivalError">Arrival date is required</span>
+                    </div>
+                    <div>
+                        <label for="arrivalTime">Arrival Time</label>
+                        <input type="time" id="arrivalTime" name="arrivalTime" value="14:00">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="departureDate">Departure Date <span class="required">*</span></label>
+                    <input type="date" id="departureDate" name="departureDate" required>
+                    <span class="error-message" id="departureError">Departure date is required</span>
+                </div>
+            </div>
+
+            <!-- Additional Services -->
+            <div class="form-group">
+                <h3 style="color: #b36254; font-size: 1.1rem; margin-bottom: 15px; border-bottom: 2px solid #b36254; padding-bottom: 10px;">
+                    <i class="fas fa-concierge-bell"></i> Additional Services
+                </h3>
+
+                <label>Free Airport Pick-up?</label>
+                <div class="radio-group">
+                    <label class="radio-option">
+                        <input type="radio" id="pickupYes" name="pickup" value="yes">
+                        <span>Yes, please pick me up on arrival</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" id="pickupNo" name="pickup" value="no" checked>
+                        <span>No, I'll make my own way there</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Special Requests -->
+            <div class="form-group">
+                <label for="specialRequests">Special Requests</label>
+                <textarea id="specialRequests" name="specialRequests" placeholder="Any special requests, allergies, or dietary requirements?"></textarea>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="form-actions">
+                <button type="submit" class="btn btn-submit">
+                    <i class="fas fa-paper-plane"></i> Submit Booking
+                </button>
+                <button type="reset" class="btn btn-reset">
+                        <nav id="navbar">
+                            <div id="logo"></div>
+                            <button class="nav-toggle" aria-label="Toggle navigation">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </button>
+                            <div class="nav-links">
+                                <ul>
+                                    <li class="item"><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                                    <li class="item"><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+                                    <li class="item"><a href="featured.html"><i class="fas fa-star"></i> Featured</a></li>
+                                    <li class="item"><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                                </ul>
+                            </div>
+                            <div class="nav-actions">
+                                <a href="index.html" class="btn btn-nav">Back to Home</a>
+                                <input type="text" placeholder="Search hotels..." class="search-box" aria-label="Search hotels">
+                            </div>
+                        </nav>

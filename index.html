@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find and book the best hotels worldwide. Compare prices, read reviews, and reserve your perfect stay today.">
+    <meta name="keywords" content="hotel booking, accommodation, travel, hospitality">
+    <meta name="author" content="Hotel Management">
+    <title>Premium Hotel Booking - Find Your Perfect Stay</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  </head>
+  
+  <body class="main" style="background-color: #d3cec8;">
+    
+        <nav id="navbar">
+          <div id="logo"></div>
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul>
+            <li class="item"><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li class="item"><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+            <li class="item"><a href="featured.html"><i class="fas fa-star"></i> Featured</a></li>
+            <li class="item"><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            <a href="HotelForm.html" class="btn btn-nav">Login / Register</a>
+            <input type="text" placeholder="Search hotels..." class="search-box" aria-label="Search hotels">
+          </ul>
+        </nav>
+
+        <div id="home" class="carousel-wrapper">
+          <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="12.jpg" class="d-block w-100" alt="Luxury Hotel Experience">
+                <div class="carousel-caption">
+                  <h2>Experience Luxury & Comfort</h2>
+                  <p>Find the perfect accommodation for your next journey</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="13.jpg" class="d-block w-100" alt="Premium Service Hotels">
+                <div class="carousel-caption">
+                  <h2>World-Class Service</h2>
+                  <p>Discover hotels with exceptional ratings and service</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="14.jpg" class="d-block w-100" alt="Affordable Stays">
+                <div class="carousel-caption">
+                  <h2>Affordable & Convenient</h2>
+                  <p>Best prices for your perfect vacation</p>
+                </div>
+              </div>
+            </div>
+            <id="featured" class="container">
+          <div class="featured-header">
+            <h2>Featured Hotels</h2>
+            <p>Discover our handpicked selection of premium hotels</p>
+          </div>
+          <div class="row">
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="20.jpg" class="card-img-top" alt="Hayatt Ahmedabad Hotel">
+                <div class="card-body">
+                  <h5 class="card-title">Hyatt Ahmedabad</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐⭐⭐</span>
+                    <span class="rating-text">Good 8.7</span>
+                  </div>
+                  <p class="card-price">₹3,024/Night</p>
+                  <a href="https://www.hyatt.com/" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="13.jpg" class="card-img-top" alt="Rang Lords Hotel Bharuch">
+                <div class="card-body">
+                  <h5 class="card-title">Rang Lords - Bharuch</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐⭐</span>
+                    <span class="rating-text">Good 7.7</span>
+                  </div>
+                  <p class="card-price">₹2,530/Night</p>
+                  <a href="https://www.makemytrip.com/" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="14.jpg" class="card-img-top" alt="Hotel Kohinoor">
+                <div class="card-body">
+                  <h5 class="card-title">Hotel Kohinoor</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐⭐⭐</span>
+                    <span class="rating-text">Excellent 9.2</span>
+                  </div>
+                  <p class="card-price">₹4,500/Night</p>
+                  <a href="https://www.kohinoorhotels.com/" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="15.jpg" class="card-img-top" alt="Hotel TGS Botad">
+                <div class="card-body">
+                  <h5 class="card-title">Hotel TGS Botad</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐⭐⭐</span>
+                    <span class="rating-text">Excellent 9.2</span>
+                  </div>
+                  <p class="card-price">₹3,520/Night</p>
+                  <a href="https://tsgresorts.in" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="16.jpg" class="card-img-top" alt="Sarover Portico Goa">
+                <div class="card-body">
+                  <h5 class="card-title">Sarover Portico - Goa</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐</span>
+                    <span class="rating-text">Good 3.7</span>
+                  </div>
+                  <p class="card-price">₹1,903/Night</p>
+                  <a href="https://www.sarovarhotels.com/" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="17.jpg" class="card-img-top" alt="Taj Skyline Ahmedabad">
+                <div class="card-body">
+                  <h5 class="card-title">Taj Skyline Ahmedabad</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐⭐⭐</span>
+                    <span class="rating-text">Good 7.2</span>
+                  </div>
+                  <p class="card-price">₹3,000/Night</p>
+                  <a href="https://www.fernhotels.com" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="18.jpg" class="card-img-top" alt="Ferm Residency Vadodara">
+                <div class="card-body">
+                  <h5 class="card-title">Ferm Residency - Vadodara</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐⭐</span>
+                    <span class="rating-text">Good 6.2</span>
+                  </div>
+                  <p class="card-price">₹3,500/Night</p>
+                  <a href="#" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="19.jpg" class="card-img-top" alt="Avkar Guest House Ahmedabad">
+                <div class="card-body">
+                  <h5 class="card-title">Avkar Guest House - Ahmedabad</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐⭐</span>
+                    <span class="rating-text">Good 5.4</span>
+                  </div>
+                  <p class="card-price">₹3,900/Night</p>
+                  <a href="#" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card hotel-card">
+                <img src="12.jpg" class="card-img-top" alt="Hotel Regent Laguna">
+                <div class="card-body">
+                  <h5 class="card-title">Hotel Regent Laguna</h5>
+                  <div class="card-rating">
+                    <span class="stars">⭐⭐⭐⭐</span>
+                    <span class="rating-text">Good 7.4</span>
+                  </div>
+                  <p class="card-price">₹6,500/Night</p>
+                  <a href="https://regentlaguna.com/" class="btn btn-book w-100 text-white">Book Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Section -->
+        <footer id="footer">
+          <div class="footer-section">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="featured.html">Featured Hotels</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h5>Support</h5>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Booking Policy</a></li>
+              <li><a href="#">Cancellation Policy</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h5>Company</h5>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Press</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h5>Follow Us</h5>
+            <div class="social-icons">
+              <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+              <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </footer>
+
+        <div class="footer-bottom">
+          <p>&copy; 2024 Hotel Management. All rights reserved.</p>
+        </div>
+        <script src="nav.js"></script>
+
+  </body>
+</html>
